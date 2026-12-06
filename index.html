@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ana Sayfa | Hammurabi Pastanesi</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="fırın, pastane, ekmek, kruvasan, simit, muffin, İzmit, Kocaeli" name="keywords">
+    <meta content="Hammurabi Pastanesi: İzmit'te doğal mayalı ekmek, tereyağlı kruvasan, simit ve taze tatlılar." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.png" rel="icon" type="image/png">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" role="status"><span class="visually-hidden">Yükleniyor...</span></div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Topbar Start -->
+    <div class="container-fluid top-bar bg-dark text-light px-0">
+        <div class="row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-9 px-5 py-1 text-start small topbar-info">
+                <span><i class="fa fa-map-marker-alt text-primary me-2" aria-hidden="true"></i>Prof. Baki Komşuoğlu Blv. No:518, İzmit / Kocaeli</span>
+                <span><i class="fa fa-phone-alt text-primary me-2" aria-hidden="true"></i><a class="text-light" href="tel:+905383000100">0538 300 01 00</a></span>
+                <span class="open-badge" id="openBadge" aria-live="polite"><i class="fa fa-clock me-2" aria-hidden="true"></i><span>Her gün 06:30 – 22:00</span></span>
+            </div>
+            <div class="col-lg-3 px-5 text-end text-nowrap">
+                <small>Bizi takip edin:</small>
+                <div class="h-100 d-inline-flex align-items-center">
+                    <a class="btn-lg-square text-primary rounded-0" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+<a class="btn-lg-square text-primary rounded-0" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+<a class="btn-lg-square text-primary rounded-0" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+<a class="btn-lg-square text-primary rounded-0" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-xl navbar-dark fixed-top py-xl-0 px-xl-5" aria-label="Ana menü">
+        <a href="index.html" class="navbar-brand ms-4 ms-xl-0" aria-label="Hammurabi Pastanesi - Ana sayfa">
+            <span class="brand-text text-primary"><img class="brand-logo" src="img/logo-sm.png" alt="" width="52" height="54">Hammurabi <small>Pastanesi</small></span>
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Menüyü aç/kapat">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-xl-0">
+                <a href="index.html" class="nav-item nav-link active" aria-current="page">Ana Sayfa</a>
+                <a href="hakkimizda.html" class="nav-item nav-link">Hakkımızda</a>
+                <a href="misyon-vizyon.html" class="nav-item nav-link">Misyon-Vizyon</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false">Ürünlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="urunler.html?k=ekmek" class="dropdown-item">Ekmekler</a><a href="urunler.html?k=unlu" class="dropdown-item">Unlu Mamuller</a><a href="urunler.html?k=tatli" class="dropdown-item">Muffin & Tatlılar</a>
+                        <a href="urunler.html" class="dropdown-item">Tüm Ürünler</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false">Birimlerimiz</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="birim.html?id=uretim" class="dropdown-item">Üretim Atölyesi</a><a href="birim.html?id=butik" class="dropdown-item">Butik Pasta & Tatlı Atölyesi</a><a href="birim.html?id=kafe" class="dropdown-item">Cafe & Satış Noktası</a>
+                    </div>
+                </div>
+                <a href="duyurular.html" class="nav-item nav-link">Duyurular</a>
+                <a href="sayilarla-hammurabi.html" class="nav-item nav-link">Sayılarla Hammurabi</a>
+                <a href="iletisim.html" class="nav-item nav-link">İletişim</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <main id="icerik" tabindex="-1">
+
+    <!-- Ürün Slider Start -->
+    <section aria-label="Öne çıkan ürünler" class="hero-wrap">
+        <div class="owl-carousel header-carousel position-relative" id="heroSlider"></div>
+        <button type="button" class="slider-toggle" id="sliderToggle" aria-pressed="false" aria-label="Otomatik geçişi durdur"><i class="fa fa-pause" aria-hidden="true"></i></button>
+    </section>
+    <!-- Ürün Slider End -->
+
+
+    <!-- Facts Start -->
+    <section class="container-xxl py-6" aria-label="Rakamlarla Hammurabi">
+        <div class="container">
+            <div class="row g-4" id="factsRow"></div>
+            <div class="text-center mt-4"><a class="btn btn-outline-primary rounded-pill py-2 px-4" href="sayilarla-hammurabi.html">Tüm rakam ve grafikleri gör <i class="fa fa-arrow-right ms-2" aria-hidden="true"></i></a></div>
+        </div>
+    </section>
+    <!-- Facts End -->
+
+
+    <!-- Duyurular Start -->
+    <section class="container-xxl bg-light py-6" aria-labelledby="duyuruBaslik">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:560px;">
+                <p class="text-primary text-uppercase mb-2">// Duyurular &amp; Kampanyalar</p>
+                <h2 class="display-6 mb-4" id="duyuruBaslik">Güncel Duyuru ve Fırsatlarımız</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <ul class="list-unstyled announce-list mb-0" id="announceList" data-limit="5"></ul>
+                    <div class="text-center mt-5">
+                        <a href="duyurular.html" class="btn btn-primary rounded-pill py-3 px-5">Daha Fazla</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Duyurular End -->
+
+
+    <!-- About Start -->
+    <section class="container-xxl py-6" aria-labelledby="hakkindaBaslik">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="row img-twice position-relative h-100">
+                        <div class="col-6"><img class="img-fluid rounded" src="img/about-1.jpg" alt="Fırından yeni çıkmış çikolatalı kruvasanlar" loading="lazy"></div>
+                        <div class="col-6 align-self-end"><img class="img-fluid rounded" src="img/about-2.jpg" alt="Dilimlenmiş taze baget" loading="lazy"></div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="h-100">
+                        <p class="text-primary text-uppercase mb-2">// Hakkımızda</p>
+                        <h2 class="display-6 mb-4" id="hakkindaBaslik" data-bind="pages.hakkimizda.baslik">Bir Yurt Mutfağında Başlayan Hikâye</h2>
+                        <p data-bind="pages.hakkimizda.p1">Hammurabi Pastanesi, 2022 yılında Gazi Öğrenci Yurdu'nda aşçılık eğitimi alan bir grup öğrencinin yurt mutfağında yaptığı ilk ekmeklerle doğdu. Gecenin geç saatlerinde yoğurduğumuz hamurları arkadaşlarımızla paylaştık; "iyi ekmek sabırla yapılır" diyen Emir Usta'nın liderliğinde bu paylaşım küçük bir fırına dönüştü.</p>
+                        <p data-bind="pages.hakkimizda.p2">Aradan geçen yıllarda aynı sabırla ve giderek genişleyen bir ürün yelpazesiyle çalışmayı sürdürüyoruz. Ekmeklerimizi doğal mayayla, kruvasanlarımızı gerçek tereyağıyla, tatlılarımızı ise günlük ve taze malzemelerle hazırlıyoruz.</p>
+                        <div class="row g-2 mb-4">
+                            <div class="col-sm-6"><i class="fa fa-check text-primary me-2" aria-hidden="true"></i>Doğal mayalı üretim</div>
+                            <div class="col-sm-6"><i class="fa fa-check text-primary me-2" aria-hidden="true"></i>Gerçek tereyağı</div>
+                            <div class="col-sm-6"><i class="fa fa-check text-primary me-2" aria-hidden="true"></i>Kişiye özel sipariş</div>
+                            <div class="col-sm-6"><i class="fa fa-check text-primary me-2" aria-hidden="true"></i>Ücretsiz toplu teslimat</div>
+                        </div>
+                        <a class="btn btn-primary rounded-pill py-3 px-5" href="hakkimizda.html">Devamını Oku</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About End -->
+
+
+    <!-- Kategoriler Start -->
+    <section class="container-xxl bg-light my-6 py-6 pt-0" aria-labelledby="katBaslik">
+        <div class="container">
+            <div class="bg-primary text-light rounded-bottom p-5 my-6 mt-0 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6"><h2 class="display-5 text-light mb-0">İzmit'in En Taze Fırını</h2></div>
+                    <div class="col-lg-6 text-lg-end">
+                        <div class="d-inline-flex align-items-center text-start">
+                            <i class="fa fa-phone-alt fa-4x flex-shrink-0" aria-hidden="true"></i>
+                            <div class="ms-4">
+                                <p class="fs-5 fw-bold mb-0">Sipariş Hattı</p>
+                                <a class="fs-2 fw-bold mb-0 text-light text-decoration-none" href="tel:+905383000100">0538 300 01 00</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:560px;">
+                <p class="text-primary text-uppercase mb-2">// Ürünlerimiz</p>
+                <h2 class="display-6 mb-4" id="katBaslik">Ürün Kategorilerimizi Keşfedin</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="product-item d-flex flex-column bg-white rounded overflow-hidden h-100">
+                        <div class="text-center p-4">
+                            <div class="d-inline-block border border-primary rounded-pill px-3 mb-3"><i class="fa fa-bread-slice me-1" aria-hidden="true"></i> <span data-cat-count="ekmek"></span></div>
+                            <h3 class="mb-3 h4">Ekmekler</h3>
+                            <span>Taş fırında, doğal mayayla ve uzun fermantasyonla pişen ekmeklerimiz.</span>
+                        </div>
+                        <div class="position-relative mt-auto">
+                            <img class="img-fluid w-100" src="img/product-2.jpg" alt="Ekmekler kategorisinden bir ürün" loading="lazy">
+                            <div class="product-overlay">
+                                <a class="btn btn-lg-square btn-outline-light rounded-circle" href="urunler.html?k=ekmek" aria-label="Ekmekler ürünlerini incele"><i class="fa fa-eye text-primary" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="product-item d-flex flex-column bg-white rounded overflow-hidden h-100">
+                        <div class="text-center p-4">
+                            <div class="d-inline-block border border-primary rounded-pill px-3 mb-3"><i class="fa fa-cookie-bite me-1" aria-hidden="true"></i> <span data-cat-count="unlu"></span></div>
+                            <h3 class="mb-3 h4">Unlu Mamuller</h3>
+                            <span>Katmanlı hamurlar, tereyağlı kruvasanlar ve sabahın vazgeçilmezi simit.</span>
+                        </div>
+                        <div class="position-relative mt-auto">
+                            <img class="img-fluid w-100" src="img/product-3.jpg" alt="Unlu Mamuller kategorisinden bir ürün" loading="lazy">
+                            <div class="product-overlay">
+                                <a class="btn btn-lg-square btn-outline-light rounded-circle" href="urunler.html?k=unlu" aria-label="Unlu Mamuller ürünlerini incele"><i class="fa fa-eye text-primary" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="product-item d-flex flex-column bg-white rounded overflow-hidden h-100">
+                        <div class="text-center p-4">
+                            <div class="d-inline-block border border-primary rounded-pill px-3 mb-3"><i class="fa fa-birthday-cake me-1" aria-hidden="true"></i> <span data-cat-count="tatli"></span></div>
+                            <h3 class="mb-3 h4">Muffin & Tatlılar</h3>
+                            <span>Çikolata, fındık ve mevsim meyveleriyle hazırlanan günlük tatlılarımız.</span>
+                        </div>
+                        <div class="position-relative mt-auto">
+                            <img class="img-fluid w-100" src="img/product-1.jpg" alt="Muffin & Tatlılar kategorisinden bir ürün" loading="lazy">
+                            <div class="product-overlay">
+                                <a class="btn btn-lg-square btn-outline-light rounded-circle" href="urunler.html?k=tatli" aria-label="Muffin & Tatlılar ürünlerini incele"><i class="fa fa-eye text-primary" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Kategoriler End -->
+
+
+    <!-- Birimler Start -->
+    <section class="container-xxl py-6" aria-labelledby="birimBaslik">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:560px;">
+                <p class="text-primary text-uppercase mb-2">// Birimlerimiz</p>
+                <h2 class="display-6 mb-4" id="birimBaslik">Üç Birim, Tek Lezzet Anlayışı</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <a href="birim.html?id=uretim" class="unit-card d-block bg-white rounded p-4 h-100 text-decoration-none">
+                        <div class="btn-lg-square bg-primary rounded-circle mb-3"><i class="fa fa-industry text-white" aria-hidden="true"></i></div>
+                        <h3 class="h5 text-dark">Üretim Atölyesi</h3>
+                        <p class="mb-0 text-secondary">Ekmek ve unlu mamullerin her gün gece yarısından itibaren üretildiği taş fırınlı merkez.</p>
+                    </a>
+                </div>
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <a href="birim.html?id=butik" class="unit-card d-block bg-white rounded p-4 h-100 text-decoration-none">
+                        <div class="btn-lg-square bg-primary rounded-circle mb-3"><i class="fa fa-birthday-cake text-white" aria-hidden="true"></i></div>
+                        <h3 class="h5 text-dark">Butik Pasta & Tatlı Atölyesi</h3>
+                        <p class="mb-0 text-secondary">Doğum günü, nişan ve kurumsal etkinlikler için kişiye özel pasta ve tatlı tasarımı.</p>
+                    </a>
+                </div>
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.5s">
+                    <a href="birim.html?id=kafe" class="unit-card d-block bg-white rounded p-4 h-100 text-decoration-none">
+                        <div class="btn-lg-square bg-primary rounded-circle mb-3"><i class="fa fa-coffee text-white" aria-hidden="true"></i></div>
+                        <h3 class="h5 text-dark">Cafe & Satış Noktası</h3>
+                        <p class="mb-0 text-secondary">Sıcak ürünleri yerinde tüketebileceğiniz, 40 kişilik, kahve ve kahvaltı servisli şubemiz.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Birimler End -->
+
+
+    <!-- Testimonial Start -->
+    <section class="container-xxl bg-light my-6 py-6 pb-0" aria-labelledby="yorumBaslik">
+        <div class="container pb-5">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width:560px;">
+                <p class="text-primary text-uppercase mb-2">// Müşteri Yorumları</p>
+                <h2 class="display-6 mb-4" id="yorumBaslik">Binlerce Müşterimiz Bize Güveniyor</h2>
+            </div>
+            <div class="owl-carousel testimonial-carousel" id="testimonialSlider"></div>
+        </div>
+    </section>
+    <!-- Testimonial End -->
+
+    </main>
+
+    <!-- Footer Start -->
+    <footer class="container-fluid bg-dark text-light footer mt-6 mb-0 py-5">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h2 class="h4 text-light mb-4">Hammurabi Pastanesi</h2>
+                    <p>Gazi Öğrenci Yurdu'nun mutfağında başlayan hikâyemizle İzmit'te doğal maya, gerçek tereyağı ve günlük taze malzemeyle ekmek, unlu mamul ve tatlı üretiyoruz.</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-square btn-outline-light rounded-circle me-1" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+<a class="btn btn-square btn-outline-light rounded-circle me-1" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+<a class="btn btn-square btn-outline-light rounded-circle me-1" href="https://x.com/" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+<a class="btn btn-square btn-outline-light rounded-circle me-1" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h2 class="h4 text-light mb-4">İletişim</h2>
+                    <address class="mb-0">
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3" aria-hidden="true"></i>Kabaoğlu, Prof. Baki Komşuoğlu Blv. Cd. No:518, 41000 İzmit / Kocaeli</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3" aria-hidden="true"></i><a class="text-light" href="tel:+905383000100">0538 300 01 00</a></p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3" aria-hidden="true"></i><a class="text-light" href="mailto:emirhanyeni63@gmail.com">emirhanyeni63@gmail.com</a></p>
+                        <p class="mb-2"><i class="fa fa-clock me-3" aria-hidden="true"></i>Her gün 06:30 – 22:00</p>
+                    </address>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h2 class="h4 text-light mb-4">Hızlı Bağlantılar</h2>
+                    <a class="btn btn-link" href="index.html">Ana Sayfa</a>
+<a class="btn btn-link" href="hakkimizda.html">Hakkımızda</a>
+<a class="btn btn-link" href="misyon-vizyon.html">Misyon-Vizyon</a>
+<a class="btn btn-link" href="urunler.html">Ürünlerimiz</a>
+<a class="btn btn-link" href="duyurular.html">Duyurular</a>
+<a class="btn btn-link" href="sayilarla-hammurabi.html">Sayılarla Hammurabi</a>
+<a class="btn btn-link" href="iletisim.html">İletişim</a>
+<a class="btn btn-link" href="admin/index.html">Yönetim Paneli</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h2 class="h4 text-light mb-4">Galeri</h2>
+                    <div class="row g-2"><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/product-1.jpg" alt="Çikolatalı muffin" loading="lazy"></div><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/product-2.jpg" alt="Köy ekmeği" loading="lazy"></div><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/product-3.jpg" alt="Kruvasan" loading="lazy"></div><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/carousel-2.jpg" alt="Simit" loading="lazy"></div><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/about-1.jpg" alt="Çikolatalı kruvasan" loading="lazy"></div><div class="col-4"><img class="img-fluid bg-light rounded p-1" src="img/service-1.jpg" alt="Fındıklı muffin" loading="lazy"></div></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a href="index.html">Hammurabi Pastanesi</a>, Tüm hakları saklıdır.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                    Web tasarım: <strong>Emirhan Yeni &bull; 241307028</strong> &mdash; TBL303 Web Tasarımı Dersi, Kocaeli Üniversitesi
+                    <br>Şablon: <a href="https://htmlcodex.com" target="_blank" rel="noopener">HTML Codex</a> / <a class="border-bottom" href="https://themewagon.com" target="_blank" rel="noopener">ThemeWagon</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top" aria-label="Sayfa başına dön"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+
+
+    <!-- Duyuru Modal -->
+    <div class="modal fade" id="announceModal" tabindex="-1" aria-labelledby="announceModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <span class="badge bg-primary mb-2" id="announceModalType"></span>
+                        <h2 class="modal-title h4" id="announceModalTitle"></h2>
+                        <small class="text-muted"><i class="far fa-calendar-alt me-1" aria-hidden="true"></i><span id="announceModalDate"></span></small>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                </div>
+                <div class="modal-body" id="announceModalBody"></div>
+                <div class="modal-footer justify-content-between">
+                    <div id="announceModalFiles" class="d-flex flex-wrap gap-2"></div>
+                    <button type="button" class="btn btn-dark rounded-pill px-4" data-bs-dismiss="modal">Kapat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Veri + sayfa betikleri -->
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/site.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

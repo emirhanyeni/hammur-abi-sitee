@@ -1,0 +1,34 @@
+/* Yönetim paneli */
+.admin-body { background: #f4eee6; font-size: .95rem; }
+.admin-shell { display: flex; min-height: 100vh; }
+.admin-sidebar { flex: 0 0 250px; background: var(--dark); color: #fff; padding: 24px 18px; display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; }
+.admin-brand { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--primary-light); text-decoration: none; margin-bottom: 28px; }
+.admin-brand small { font-family: 'Nunito', sans-serif; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; }
+.admin-nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.admin-link { color: #e9dccd; text-decoration: none; padding: 10px 14px; border-radius: 8px; font-weight: 600; }
+.admin-link:hover { background: rgba(255,255,255,.1); color: #fff; }
+.admin-link.active { background: var(--primary); color: #fff; }
+.admin-note { color: #cdb9a5; }
+.admin-main { flex: 1; min-width: 0; }
+.admin-top { background: #fff; padding: 16px 24px; border-bottom: 1px solid rgba(43,26,18,.1); position: sticky; top: 0; z-index: 10; }
+.admin-card { background: #fff; border-radius: 12px; padding: 22px; box-shadow: 0 2px 14px rgba(43,26,18,.07); }
+.admin-card.p-0 { overflow: hidden; }
+.admin-card .table th { background: #faf5ee; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.admin-thumb { width: 64px; height: 48px; object-fit: cover; border-radius: 6px; }
+.admin-stat { display: block; background: #fff; border-radius: 12px; padding: 20px; text-align: center; color: var(--dark); box-shadow: 0 2px 14px rgba(43,26,18,.07); transition: .3s; }
+.admin-stat:hover { transform: translateY(-3px); color: var(--dark); }
+.admin-stat i { font-size: 1.8rem; color: var(--primary); }
+.admin-stat-num { display: block; font-family: 'Playfair Display', serif; font-size: 2.4rem; font-weight: 700; }
+.admin-stat-label { color: var(--secondary); }
+.img-chip { position: relative; width: 96px; }
+.img-chip img { width: 96px; height: 72px; object-fit: cover; border-radius: 8px; border: 1px solid #ddd; }
+.img-chip .badge { position: absolute; left: 4px; bottom: 6px; }
+.img-chip .btn-close { position: absolute; top: 3px; right: 3px; background-color: #fff; border-radius: 50%; padding: 5px; opacity: .95; }
+@media (max-width: 991.98px) {
+    .admin-shell { flex-direction: column; }
+    .admin-sidebar { position: static; height: auto; flex-basis: auto; }
+    .admin-nav { flex-direction: row; flex-wrap: wrap; }
+    .admin-note { display: none; }
+}
+
+.brand-logo { height: 44px; width: auto; margin-right: 10px; padding: 2px 5px; background: #FDF5EB; border-radius: 50%; vertical-align: middle; }

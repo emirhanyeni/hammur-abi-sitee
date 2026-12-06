@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <title>Ürün Yönetimi | Yönetim Paneli</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex">
+    <link href="../img/favicon.png" rel="icon" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/admin.css" rel="stylesheet">
+</head>
+<body class="admin-body">
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+    <div class="admin-shell">
+        <aside class="admin-sidebar" aria-label="Yönetim menüsü">
+            <a class="admin-brand" href="index.html"><img class="brand-logo" src="../img/logo-sm.png" alt="" width="44" height="46">Hammurabi <small>Yönetim</small></a>
+            <nav class="admin-nav"><a class="admin-link" href="index.html"><i class="fa fa-tachometer-alt me-2" aria-hidden="true"></i>Panel</a><a class="admin-link active" href="urunler.html" aria-current=page><i class="fa fa-bread-slice me-2" aria-hidden="true"></i>Ürünler</a><a class="admin-link" href="duyurular.html"><i class="fa fa-bullhorn me-2" aria-hidden="true"></i>Duyurular</a><a class="admin-link" href="sayfalar.html"><i class="fa fa-file-alt me-2" aria-hidden="true"></i>Sayfa İçerikleri</a><a class="admin-link" href="sayilar.html"><i class="fa fa-chart-bar me-2" aria-hidden="true"></i>Grafik Verileri</a><a class="admin-link" href="mesajlar.html"><i class="fa fa-envelope-open-text me-2" aria-hidden="true"></i>Gelen Mesajlar</a><hr class="border-secondary"><a class="admin-link" href="../index.html" target="_blank"><i class="fa fa-external-link-alt me-2" aria-hidden="true"></i>Siteyi Görüntüle</a></nav>
+            <p class="admin-note small mb-0"><i class="fa fa-info-circle me-1" aria-hidden="true"></i>Değişiklikler bu tarayıcıda (localStorage) saklanır; sunucu işlemi yapılmaz.</p>
+        </aside>
+        <div class="admin-main">
+            <header class="admin-top d-flex align-items-center justify-content-between">
+                <h1 class="h4 mb-0">Ürün Yönetimi</h1>
+                <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill" id="resetAll"><i class="fa fa-undo me-1" aria-hidden="true"></i>Varsayılan verilere dön</button>
+            </header>
+            <main id="icerik" tabindex="-1" class="p-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+                    <p class="mb-0 text-secondary">Ürün ekleyin, düzenleyin veya silin. Slider'a eklenen ürünler ana sayfada otomatik döner.</p>
+                    <button type="button" class="btn btn-primary rounded-pill" id="addProduct"><i class="fa fa-plus me-2" aria-hidden="true"></i>Yeni Ürün</button>
+                </div>
+                <div class="admin-card p-0"><div class="table-responsive"><table class="table align-middle mb-0">
+                    <caption class="visually-hidden">Ürün listesi</caption>
+                    <thead><tr><th scope="col">Görsel</th><th scope="col">Ürün</th><th scope="col">Kategori</th><th scope="col">Fiyat</th><th scope="col">Slider</th><th scope="col" class="text-end">İşlem</th></tr></thead>
+                    <tbody id="productRows"></tbody></table></div></div>
+
+                <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
+                  <div class="modal-dialog modal-lg modal-dialog-scrollable"><form class="modal-content" id="productForm" novalidate>
+                    <div class="modal-header"><h2 class="modal-title h5" id="productModalTitle">Ürün</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button></div>
+                    <div class="modal-body">
+                      <div class="row g-3">
+                        <div class="col-md-8"><label class="form-label" for="pAd">Ürün adı *</label><input class="form-control" id="pAd" required></div>
+                        <div class="col-md-4"><label class="form-label" for="pKategori">Kategori *</label><select class="form-select" id="pKategori"></select></div>
+                        <div class="col-12"><label class="form-label" for="pOzet">Kısa özet *</label><input class="form-control" id="pOzet" required maxlength="160"></div>
+                        <div class="col-12"><label class="form-label" for="pAciklama">Açıklama *</label><textarea class="form-control" id="pAciklama" rows="4" required></textarea></div>
+                        <div class="col-md-4"><label class="form-label" for="pFiyat">Fiyat (₺) *</label><input class="form-control" id="pFiyat" type="number" min="0" step="0.5" required></div>
+                        <div class="col-md-8"><label class="form-label" for="pBirim">Birim / gramaj</label><input class="form-control" id="pBirim" placeholder="adet (700 g)"></div>
+                        <div class="col-12"><label class="form-label" for="pOzellikler">Özellikler (her satıra bir özellik)</label><textarea class="form-control" id="pOzellikler" rows="4"></textarea></div>
+                        <div class="col-12"><span class="form-label d-block">Görseller (ilk görsel ana görseldir)</span>
+                          <div class="d-flex flex-wrap gap-2 mb-2" id="pImgs"></div>
+                          <div class="row g-2">
+                            <div class="col-md-6"><div class="input-group"><select class="form-select" id="pImgSelect" aria-label="Mevcut görsellerden seç"></select><button type="button" class="btn btn-outline-primary" id="pImgAdd">Ekle</button></div></div>
+                            <div class="col-md-6"><input class="form-control" type="file" id="pImgFile" accept="image/*" multiple aria-label="Bilgisayardan görsel yükle"></div>
+                          </div></div>
+                        <div class="col-md-6"><div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="pSlider"><label class="form-check-label" for="pSlider">Ana sayfa slider'ında göster</label></div></div>
+                        <div class="col-md-6"><label class="form-label" for="pSlogan">Slider sloganı</label><input class="form-control" id="pSlogan"></div>
+                      </div>
+                    </div>
+                    <div class="modal-footer"><button type="button" class="btn btn-light rounded-pill" data-bs-dismiss="modal">Vazgeç</button><button type="submit" class="btn btn-primary rounded-pill px-4">Kaydet</button></div>
+                  </form></div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" aria-live="polite"><div id="adminToast" class="toast align-items-center text-white bg-dark border-0" role="status" aria-atomic="true"><div class="d-flex"><div class="toast-body" id="adminToastMsg"></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Kapat"></button></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="../js/data.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/admin.js"></script>
+    <script src="../js/admin-products.js"></script>
+</body>
+</html>
